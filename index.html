@@ -1,154 +1,117 @@
 <!DOCTYPE HTML>
-<!--
-	Big Picture by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
 <html>
-	<head>
-		<title>Big Picture by HTML5 UP</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-	</head>
-	<body class="is-preload">
+  <head>
+    <title>Aidden Torres — Personal Site</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+    <link rel="stylesheet" href="assets/css/main.css" />
+    <noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+    
+<style>
+  body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;margin:0;line-height:1.5}
+  header#header{display:flex;justify-content:space-between;align-items:center;padding:1rem 1.25rem;border-bottom:1px solid #eee}
+  header#header h1{margin:0;font-size:1.1rem}
+  header#header nav ul{margin:0;padding:0;list-style:none;display:flex;gap:1rem}
+  header#header nav a{text-decoration:none}
+  .main{padding:1.25rem}
+  .box{background:#fafafa;border:1px solid #eee;border-radius:12px;padding:1rem}
+  .content{max-width:960px;margin:0 auto}
+  .button{display:inline-block;padding:.5rem .75rem;border:1px solid #333;text-decoration:none;border-radius:8px}
+  footer#footer{padding:2rem 1.25rem;border-top:1px solid #eee;text-align:center;color:#666}
+  img{max-width:100%;height:auto}
+</style>
 
-		<!-- Header -->
-			<header id="header">
-				<h1>Big Picture</h1>
-				<nav>
-					<ul>
-						<li><a href="#intro">Intro</a></li>
-						<li><a href="#one">What I Do</a></li>
-						<li><a href="#two">Who I Am</a></li>
-						<li><a href="#work">My Work</a></li>
-						<li><a href="#contact">Contact</a></li>
-					</ul>
-				</nav>
-			</header>
+  </head>
+  <body class="is-preload">
+    <header id="header">
+      <h1>Aidden Torres</h1>
+      <nav>
+        <ul>
+          <li><a href="#intro">Home</a></li>
+          <li><a href="#one">What I Do</a></li>
+          <li><a href="#two">Who I Am</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="assets/docs/Aidden_Torres_Resume.pdf" target="_blank" rel="noopener">Resume</a></li>
+        </ul>
+      </nav>
+    </header>
 
-		<!-- Intro -->
-			<section id="intro" class="main style1 dark fullscreen">
-				<div class="content">
-					<header>
-						<h2>Nice to Have You</h2>
-					</header>
-					<p>!!!!!!</p>
-					<footer>
-						<a href="#one" class="button style2 down">More</a>
-					</footer>
-				</div>
-			</section>
+    <section id="intro" class="main style1 dark fullscreen">
+      <div class="content">
+        <header><h2>Hi, I’m Aidden Torres</h2></header>
+        <p>I’m a CS student at NMSU focused on systems, security, and human-centered computing.
+        I build reliable, accessible software and enjoy turning research and prototypes into working apps.</p>
+        <figure style="margin:1rem 0;">
+          <img src="images/aidden.jpg" alt="Photo of Aidden Torres" style="max-width:220px;border-radius:8px;">
+          <figcaption>Area of expertise: systems programming, security, HCI prototyping.</figcaption>
+        </figure>
+        <footer>
+          <a href="portfolio.html" class="button style2">View Portfolio</a>
+          <a href="#contact" class="button style2">Contact</a>
+        </footer>
+      </div>
+    </section>
 
-		<!-- One -->
-			<section id="one" class="main style2 right dark fullscreen">
-				<div class="content box style2">
-					<header>
-						<h2>What I Do</h2>
-					</header>
-					<p>I am currently a student at NMSU with a plan to graduate by May of 2026. I work Part-time at Wal-Mart so that I can afford to go to school</p>
-				</div>
-				<a href="#two" class="button style2 down anchored">Next</a>
-			</section>
+    <section id="one" class="main style2 right dark fullscreen">
+      <div class="content box style2">
+        <header><h2>What I Do</h2></header>
+        <p>I am currently a student at NMSU with a plan to graduate by May of 2026.
+        I work part-time at Walmart to help fund my education. I focus on system-level code,
+        security projects, and HCI prototyping.</p>
+      </div>
+      <a href="#two" class="button style2 down anchored">Next</a>
+    </section>
 
-		<!-- Two -->
-			<section id="two" class="main style2 left dark fullscreen">
-				<div class="content box style2">
-					<header>
-						<h2>Who I Am</h2>
-					</header>
-					<p>My Name is Aidden Torres and I am a college student who is trying to get a degree to make his life easier</p>
-				</div>
-				<a href="#work" class="button style2 down anchored">Next</a>
-			</section>
+    <section id="two" class="main style2 left dark fullscreen">
+      <div class="content box style2">
+        <header><h2>Who I Am</h2></header>
+        <p>My name is Aidden Torres. I enjoy building things that people actually use -
+        from socket-level networking tools to small compilers that emit RISC-V assembly.
+        I value accessibility, clarity, and simple UI flows.</p>
+      </div>
+      <a href="portfolio.html" class="button style2 down anchored">Portfolio</a>
+    </section>
 
-		<!-- Work -->
-			<section id="work" class="main style3 primary">
-				<div class="content">
-					<header>
-						<h2>My Work</h2>
-						<p>Lorem ipsum dolor sit amet et sapien sed elementum egestas dolore condimentum.
-						Fusce blandit ultrices sapien, in accumsan orci rhoncus eu. Sed sodales venenatis
-						arcu, id varius justo euismod in. Curabitur egestas consectetur magna vitae.</p>
-					</header>
+    <section id="contact" class="main style3 secondary">
+      <div class="content">
+        <header>
+          <h2>Say Hello.</h2>
+          <p>Get into contact</p>
+          <p>
+            <strong>Email:</strong> <a href="mailto:aiddentorres@nmsu.edu">aiddentorres@nmsu.edu</a><br>
+            <strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/your-handle" target="_blank" rel="noopener">linkedin.com/in/your-handle</a><br>
+            <strong>GitHub:</strong> <a href="https://github.com/your-username" target="_blank" rel="noopener">github.com/your-username</a>
+          </p>
+        </header>
+        <div class="box">
+          <form method="post" action="#">
+            <div class="fields">
+              <div class="field half"><input type="text" name="name" placeholder="Name" /></div>
+              <div class="field half"><input type="email" name="email" placeholder="Email" /></div>
+              <div class="field"><textarea name="message" placeholder="Message" rows="6"></textarea></div>
+            </div>
+            <ul class="actions special">
+              <li><input type="submit" value="Send Message" /></li>
+            </ul>
+          </form>
+        </div>
+      </div>
+    </section>
 
-					<!-- Gallery  -->
-						<div class="gallery">
-							<article class="from-left">
-								<a href="images/fulls/01.jpg" class="image fit"><img src="images/thumbs/01.jpg" title="The Anonymous Red" alt="" /></a>
-							</article>
-							<article class="from-right">
-								<a href="images/fulls/02.jpg" class="image fit"><img src="images/thumbs/02.jpg" title="Airchitecture II" alt="" /></a>
-							</article>
-							<article class="from-left">
-								<a href="images/fulls/03.jpg" class="image fit"><img src="images/thumbs/03.jpg" title="Air Lounge" alt="" /></a>
-							</article>
-							<article class="from-right">
-								<a href="images/fulls/04.jpg" class="image fit"><img src="images/thumbs/04.jpg" title="Carry on" alt="" /></a>
-							</article>
-							<article class="from-left">
-								<a href="images/fulls/05.jpg" class="image fit"><img src="images/thumbs/05.jpg" title="The sparkling shell" alt="" /></a>
-							</article>
-							<article class="from-right">
-								<a href="images/fulls/06.jpg" class="image fit"><img src="images/thumbs/06.jpg" title="Bent IX" alt="" /></a>
-							</article>
-						</div>
+    <footer id="footer">
+      <ul class="menu">
+        <li>© Aidden Torres</li><li>Design: <a href="https://html5up.net">HTML5 UP</a></li>
+      </ul>
+    </footer>
 
-				</div>
-			</section>
-
-		<!-- Contact -->
-			<section id="contact" class="main style3 secondary">
-				<div class="content">
-					<header>
-						<h2>Say Hello.</h2>
-						<p>Get into contact</p>
-					</header>
-					<div class="box">
-						<form method="post" action="#">
-							<div class="fields">
-								<div class="field half"><input type="text" name="name" placeholder="Name" /></div>
-								<div class="field half"><input type="email" name="email" placeholder="Email" /></div>
-								<div class="field"><textarea name="message" placeholder="Message" rows="6"></textarea></div>
-							</div>
-							<ul class="actions special">
-								<li><input type="submit" value="Send Message" /></li>
-							</ul>
-						</form>
-					</div>
-				</div>
-			</section>
-
-		<!-- Footer -->
-			<footer id="footer">
-
-				<!-- Icons -->
-					<ul class="icons">
-						<li><a href="#" class="icon brands fa-twitter"><span class="label">Twitter</span></a></li>
-						<li><a href="#" class="icon brands fa-facebook-f"><span class="label">Facebook</span></a></li>
-						<li><a href="#" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
-						<li><a href="#" class="icon brands fa-linkedin-in"><span class="label">LinkedIn</span></a></li>
-						<li><a href="#" class="icon brands fa-dribbble"><span class="label">Dribbble</span></a></li>
-						<li><a href="#" class="icon brands fa-pinterest"><span class="label">Pinterest</span></a></li>
-					</ul>
-
-				<!-- Menu -->
-					<ul class="menu">
-						<li>&copy; Untitled</li><li>Design: <a href="https://html5up.net">HTML5 UP</a></li>
-					</ul>
-
-			</footer>
-
-		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/jquery.poptrox.min.js"></script>
-			<script src="assets/js/jquery.scrolly.min.js"></script>
-			<script src="assets/js/jquery.scrollex.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
-
-	</body>
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/jquery.poptrox.min.js"></script>
+    <script src="assets/js/jquery.scrolly.min.js"></script>
+    <script src="assets/js/jquery.scrollex.min.js"></script>
+    <script src="assets/js/browser.min.js"></script>
+    <script src="assets/js/breakpoints.min.js"></script>
+    <script src="assets/js/util.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
 </html>
